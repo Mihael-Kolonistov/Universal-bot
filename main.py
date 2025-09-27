@@ -3,7 +3,7 @@ import os
 import cv2
 from aiogram import executor, types, Dispatcher, Bot
 from pyzbar.pyzbar import decode
-TOKEN = "8488927434:AAG8Izo0Tf3EMnRqPYIHgHKJvP9hCP0RzcY"
+TOKEN = ""
 
 bot = Bot(token=TOKEN, parse_mode='HTML')
 dp = Dispatcher(bot=bot)
@@ -123,4 +123,5 @@ async def start(message: types.Message):
                
 if __name__ == "__main__":
     executor.start_polling(dispatcher=dp)
+
 
